@@ -1,0 +1,85 @@
+.app {
+	display: flex;
+  	justify-content: center;
+  	align-items: center;
+	height: 100vh;
+  	background-color: #fdf6e3;
+}
+
+.container {
+	display: flex;
+  	flex-direction: column;
+  	width: 500px;
+	padding: 20px;
+	background-color: #ffffff;
+	border-radius: 16px;
+	box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.display {
+	display: flex;
+	justify-content: flex-end;
+	align-items: center;
+	height: 60px;
+	margin-bottom: 20px;
+  	padding: 0 10px;
+  	border: 2px solid #ccc;
+  	border-radius: 8px;
+	font-size: 35px;
+	background-color: #ffffff;
+	color: #333333;
+}
+
+.result {
+	padding-right: 20px;
+	color: rgb(122, 172, 130);
+	font-weight: bold;
+}
+
+.buttonsContainer {
+	display: flex;
+  	flex-wrap: wrap;
+	gap: 10px;
+	justify-content: space-between;
+}
+
+.button {
+	flex: 0 0 22%;
+	margin-top: 20px;
+	padding: 15px 0;
+	font-size: 20px;
+	border: none;
+	border-radius: 8px;
+	transition: background-color 0.2s;
+	cursor: pointer;
+}
+
+.buttonNumber {
+	background-color: #d8bcdf;
+}
+
+.buttonNumber:hover {
+  	background-color: #ebd8f0;
+}
+
+.buttonOperator {
+	background-color: #eecd98;
+	font-weight: bold;
+}
+
+.buttonOperator:hover {
+  	background-color: #f0dfc1;
+}
+
+.buttonAction {
+	background-color: #aecdde;
+	font-weight: bold;
+}
+
+.buttonAction:hover {
+	background-color: #c7d9e3;
+}
+
+.zeroButton {
+  flex: 0 0 48%;
+}
